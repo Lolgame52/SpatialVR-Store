@@ -3,7 +3,7 @@
     {
       "id": "gtag-web",
       "title": "Gorilla Tag Web",
-      "desc": "Веб-порт Gorilla Tag на Unity WebGL (положите gtagweb-main.zip в Releases v1)",
+      "desc": "Веб-порт Gorilla Tag на Unity WebGL (загрузите gtagweb-main.zip в GitHub Releases и вставьте ссылку ниже)",
       "version": "1.0",
       "entry": "index.html",
       "iconUrl": "",
