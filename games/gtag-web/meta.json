@@ -1,0 +1,7 @@
+{
+  "title": "Gorilla Tag Web",
+  "desc": "Веб-порт Gorilla Tag на Unity WebGL (загрузите gtagweb-main.zip в GitHub Releases и вставьте ссылку ниже)",
+  "version": "1.0",
+  "entry": "index.html",
+  "downloadUrl": "https://github.com/Lolgame52/SpatialVR-Store/releases/download/v1/gtagweb-main.zip"
+}
